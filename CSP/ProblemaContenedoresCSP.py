@@ -105,7 +105,7 @@ restricciones.append((variables,limite_BarcoE))
 
 problem = CspProblem(variables,dominios,restricciones)
 #solution = backtrack(problem,variable_heuristic='MOST_CONSTRAINED_VARIABLE',value_heuristic='LEAST_CONSTRAINING_VALUE')
-solution = min_conflicts(problem, iterations_limit=1000)
+solution = min_conflicts(problem, iterations_limit=10000)
 print("Solution: ")
 print(solution)
     
