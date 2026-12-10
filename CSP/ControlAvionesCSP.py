@@ -1,6 +1,6 @@
 from simpleai.search import CspProblem,backtrack,min_conflicts
 from itertools import combinations
-Variables = {"GPS","HA1","HA2","NI","Alertas","Comunicaciones","MM","SH"}
+Variables =["GPS","HA1","HA2","NI","Alertas","Comunicaciones","MM","SH"]
 dominos = {
     "GPS":[1,2,3,4,5,6,7,8,9],
     "HA1":[1,2,3,4,5],
